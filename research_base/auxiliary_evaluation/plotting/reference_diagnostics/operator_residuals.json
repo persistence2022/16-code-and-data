@@ -1,0 +1,9 @@
+{
+  "null_control": {
+    "max_operator_additivity_absolute_error": 1.1102230246251565e-15,
+    "max_saved_source_minus_direct_absolute_error": 4.2693626411960395e-13,
+    "max_reference_operator_implementation_error": 3.0904168113465857e-12,
+    "max_low_operator_implementation_error": 3.736788656283352e-12,
+    "max_interval_upper_difference": 0.031481202936258335
+  }
+}

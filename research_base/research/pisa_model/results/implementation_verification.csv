@@ -1,0 +1,12 @@
+test,value,threshold
+Conic endpoints oddness and implicit residual,1.1592289628215e-14,1e-10
+Conic analytical tangent finite difference,7.67580070092823e-09,2e-05
+Sand dm/dw analytical cross tangent,9.01045675219424e-12,2e-05
+Sand dm/dtheta analytical tangent,5.9933484770372e-12,2e-05
+Timoshenko cantilever tip displacement,7.7715611723761e-16,1e-10
+Timoshenko cantilever tip rotation,1.22124532708767e-15,1e-10
+Assembled nonlinear directional Jacobian,1.15875394789337e-08,2e-07
+Sand Table7 Hult maximum absolute error MN,4.94318867261256e-05,0.002
+Sand Table7 Hsd maximum absolute error MN,4.99271931528877e-05,0.0001
+Sand global force and moment balance,2.05239377489389e-08,2e-07
+Frozen diameter equal actual reproduces default,0,1e-12

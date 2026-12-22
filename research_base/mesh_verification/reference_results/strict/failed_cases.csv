@@ -1,0 +1,3 @@
+case_id,treatment,elements,relative_tolerance,path_index,reported_relative_residual
+Clay_D1,Updated,80,1e-9,35,1.154e-09
+Clay_D1,Frozen,80,1e-9,34,1.096e-09
