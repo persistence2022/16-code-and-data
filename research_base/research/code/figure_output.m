@@ -21,6 +21,7 @@ switch char(id)
  case 'F037_finite_diameter_effects',stem='Figure_19';
  case 'F039_force_displacement_factors',stem='Figure_20';
  case 'Figure_21',stem='Figure_21';
+ case 'Figure_22',stem='Figure_22';
  case 'Fig05_soil_inputs',stem='Figure_S01';
  case 'Fig20_published_table_reproduction',stem='Figure_S02';
  case 'Fig28_independent_numerical_checks',stem='Figure_S03';

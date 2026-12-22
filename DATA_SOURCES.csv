@@ -42,3 +42,19 @@ response_analysis/matched_decisions.csv,paired classifications,Pair common-force
 response_analysis/refined_differences.csv,paired contrasts,Calculate profile differences from refined_forces/refined_responses.csv,response_analysis/compare_responses.py,1552 pairs. Clay D2 minus Sand 55 in percentage points and mm
 response_analysis/limit_scenarios.csv,limit sensitivity,Apply nine sets of limits to the common-force rows in diameter_study/sensitivity.csv,response_analysis/compare_responses.py,Table S34. Changed decisions on 320 states and grouped counts
 response_analysis/nominal_forces.csv,force comparison,Interpolate published_design_curves.csv and predicted_curves.csv at 70 mm and compare the nominal discrepancy with widths from displacement_limits.csv,response_analysis/compare_responses.py,Clay D2 and Sand 55. Forces in MN and dimensionless scale ratio
+transition/integrals.csv,calculated response,Finite element sweep over 100 forces and two meshes,transition/transition.py,mm and percent for three integration grids
+transition/orders.csv,calculated response,Finite element sweep over 100 forces and two meshes,transition/transition.py,mm and percent for 24 update orders
+transition/path.csv,calculated response,Finite element sweep over 100 forces and two meshes,transition/transition.py,mm and reduction slopes at 65 diameters
+transition/states.csv,calculated response,Finite element sweep over 100 forces and two meshes,transition/transition.py,Ground displacement in mm for 16 combinations of reaction diameters
+transition/terms.csv,calculated response,Finite element sweep over 100 forces and two meshes,transition/transition.py,Local slope components and fractions of depth at zero tangent
+transition/transition.csv,calculated response,Finite element sweep over 100 forces and two meshes,transition/transition.py,"MN, mm and shares in percent. Paired differences in percentage points"
+joint/clay_force_checks.csv,calculated response,Implicit midpoint solution in clay,joint/clay_midpoint.py,"MN, mm, degrees and MPa for prescribed forces and strength scenarios"
+joint/clay_limits.csv,calculated response,Implicit midpoint solution in clay,joint/clay_midpoint.py,Force limits in MN and shares in percent at 70 mm
+joint/clay_orders.csv,calculated response,Implicit midpoint solution in clay,joint/clay_midpoint.py,Contributions in mm or MN according to control variable
+joint/clay_shares.csv,calculated response,Implicit midpoint solution in clay,joint/clay_midpoint.py,mm and percent for four forces and three grids
+joint/endpoints.csv,calculated response,Implicit midpoint solution in clay and sand,joint/limits_midpoint.py,"MN, mm, degrees and MPa for 768 and 1536 depth intervals"
+joint/fe_endpoints.csv,calculated response,Force and response control by finite elements,joint/joint_limits.m,"MN, mm, degrees and MPa for 40 branches"
+joint/fe_force_paths.csv,calculated response,Force and response control by finite elements,joint/joint_limits.m,"MN, mm, degrees and MPa along 40 force paths"
+joint/force_sampling.csv,counts,Translated grids with joint and displacement endpoints,joint/force_sampling.py,Forces in MN and counts for 20 grid offsets
+joint/joint_intervals.csv,calculated response,Implicit midpoint solution in clay and sand,joint/limits_midpoint.py,Frozen and updated loads and interval width in MN
+joint/probe_10p300_MN.csv,calculated response,Implicit midpoint solution in clay and sand,joint/limits_midpoint.py,"mm, degrees and MPa at 10.300 MN"

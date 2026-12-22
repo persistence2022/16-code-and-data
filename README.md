@@ -15,7 +15,7 @@ Set the current folder to the one containing `run_supplement.m`. Each command wo
 | Command | Calculation | Main output |
 | --- | --- | --- |
 | `run_supplement('checks')` | Evaluate the geometric bounds of the 120 design states and solve two prescribed displacement states | MATLAB structure |
-| `run_supplement('figures')` | Render Figures 3 and 5–21 and Figures S1–S19 | `outputs/figures` in FIG, PDF, SVG and EMF |
+| `run_supplement('figures')` | Render Figures 3 and 5–22 and Figures S1–S19 | `outputs/figures` in FIG, PDF, SVG and EMF |
 | `run_supplement('response')` | Solve the force and displacement controls, integrate tangents and vary wall thickness | `outputs/response` |
 | `run_supplement('finite_update')` | Compute the two update orders, reaction contributions, equilibrium shares and mesh and quadrature effects | `outputs/finite_update` |
 | `run_supplement('diameter')` | Vary common force, section model, wall thickness, graph reading and soil properties | `outputs/diameter/sensitivity.csv` |
@@ -130,3 +130,9 @@ python independent_bvp_reference.py
 ```
 
 These commands replace the two corresponding CSV files in `pisa_model/results`. Run the MATLAB comparisons again to use the regenerated curves.
+
+## Load dependence and combined limits
+
+- For Figure 22a and Table S35, run `python -B transition/transition.py` from this directory. The [load sweep](transition/README.md) covers 100 positive forces on each of two meshes. The shaded range uses paired differences within each update order.
+- For Equation (17) and Tables S36 and S37, use `addpath('joint')` and then `joint_limits()` in MATLAB. Run `python -B joint/force_sampling.py` in a shell to count changes on shifted load grids. The commands `python -B joint/limits_midpoint.py` and `python -B joint/clay_midpoint.py` solve the first-order equations by implicit midpoint differences. See the [combined limits and reaction contributions](joint/README.md) for settings and outputs.
+- Figure 22b uses the 1,536-interval solutions. The figure command reads the supplied tables. To plot new results, replace `transition/transition.csv` and `joint/joint_intervals.csv` in a working copy with the corresponding files from `outputs` before running `run_supplement('figures')`.
