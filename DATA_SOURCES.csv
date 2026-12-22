@@ -58,3 +58,15 @@ joint/fe_force_paths.csv,calculated response,Force and response control by finit
 joint/force_sampling.csv,counts,Translated grids with joint and displacement endpoints,joint/force_sampling.py,Forces in MN and counts for 20 grid offsets
 joint/joint_intervals.csv,calculated response,Implicit midpoint solution in clay and sand,joint/limits_midpoint.py,Frozen and updated loads and interval width in MN
 joint/probe_10p300_MN.csv,calculated response,Implicit midpoint solution in clay and sand,joint/limits_midpoint.py,"mm, degrees and MPa at 10.300 MN"
+design/clay_sensitivity.csv,calculated response,Implicit midpoint solution,design/design.py,"Local and integrated changes in displacement, mm and percent"
+design/control_shares.csv,calculated response,Implicit midpoint solution,design/design.py,Force increments in MN and shares in percent over 24 orders
+design/mixed_limits.csv,calculated response,Implicit midpoint solution,design/design.py,Force limits in MN in 16 states
+design/order_effect.csv,calculated response,Differences between finite element states,design/design.py,Pair interaction in mm and counts by order
+design/wall_switches.csv,calculated response,Implicit midpoint solution,design/design.py,Wall thickness at simultaneous limits in mm and corresponding force in MN
+design/wall_limits.csv,calculated response,Implicit midpoint solution,design/design.py,"Limiting forces in MN, responses in mm and degrees, stress in MPa"
+design/soil_switches.csv,calculated response,Implicit midpoint solution,design/design.py,Thresholds in mm under strength and relative density changes
+design/load_probe.csv,calculated response,Implicit midpoint solution,design/design.py,"Responses in mm, degrees and MPa at 12.300 MN"
+design/fe_endpoints.csv,calculated response,Finite element solution,design/wall_fem.m,"Forces in MN and responses in mm, degrees and MPa at response limits"
+design/fe_force_paths.csv,calculated response,Finite element solution,design/wall_fem.m,"Forces in MN and responses in mm, degrees and MPa at 138 mm thickness"
+conic/reaction_comparison.csv,calculated response,Common-grid comparison with OpenPile 1.0.2 and 1.0.3,conic/common_grid.py and conic/compare_conic.m,SI reactions on 3936 common coordinates and dimensionless differences
+conic/reaction_summary.csv,calculated response,Common-grid comparison with OpenPile 1.0.2 and 1.0.3,conic/common_grid.py and conic/compare_conic.m,Counts and maximum normalised differences by soil and reaction

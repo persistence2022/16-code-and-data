@@ -70,6 +70,7 @@ switch mode
   plot_response_factors(fullfile(research,'reference_results','response'),out);
   plot_common_load(fullfile(root,'diameter_study','sensitivity.csv'),out);
   plot_transition_limits(root,out);
+  plot_wall_limits(root,out);
 end
 end
 function restore_session(p,d)

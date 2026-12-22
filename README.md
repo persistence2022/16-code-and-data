@@ -15,7 +15,7 @@ Set the current folder to the one containing `run_supplement.m`. Each command wo
 | Command | Calculation | Main output |
 | --- | --- | --- |
 | `run_supplement('checks')` | Evaluate the geometric bounds of the 120 design states and solve two prescribed displacement states | MATLAB structure |
-| `run_supplement('figures')` | Render Figures 3 and 5–22 and Figures S1–S19 | `outputs/figures` in FIG, PDF, SVG and EMF |
+| `run_supplement('figures')` | Render Figures 3 and 5–23 and Figures S1–S19 | `outputs/figures` in FIG, PDF, SVG and EMF |
 | `run_supplement('response')` | Solve the force and displacement controls, integrate tangents and vary wall thickness | `outputs/response` |
 | `run_supplement('finite_update')` | Compute the two update orders, reaction contributions, equilibrium shares and mesh and quadrature effects | `outputs/finite_update` |
 | `run_supplement('diameter')` | Vary common force, section model, wall thickness, graph reading and soil properties | `outputs/diameter/sensitivity.csv` |
@@ -121,7 +121,7 @@ For both paired comparison tables, the contrasts subtract Sand 55 from Clay D2. 
 
 From `research_base/research/pisa_model`, run `run_pisa_validation`, `run_pisa_crosschecks` and `run_cowden_profile_verification` in MATLAB. These functions write to `results` in that folder. They compare response curves, analytical derivatives, published tables and a collocation solution of the same equations. The collocation comparison distinguishes the full mesh range from the default and finer meshes. Its relative force error exceeds 0.001 on the coarsest discretisation. The default and finer meshes satisfy this limit. The Cowden profile comparison uses the C1 geometry because the available modulus profile extends only to 50 m.
 
-The MATLAB comparisons read the supplied OpenPile curves and boundary-value solutions. To regenerate these two inputs, use a separate Python environment in the `pisa_model` folder. The numerical dependencies include OpenPile 1.0.2 and SciPy 1.17.1. The OpenPile comparison distinguishes values affected by the endpoint convention.
+The MATLAB comparisons read the supplied OpenPile curves and boundary-value solutions. To regenerate these two inputs, use a separate Python environment in the `pisa_model` folder. The numerical dependencies include OpenPile 1.0.2 and SciPy 1.17.1. For the common-grid comparison in Table S6, see [the reaction functions](conic/README.md). OpenPile 1.0.3 is evaluated at the same 3,936 abscissae as 1.0.2.
 
 ```text
 python -m pip install -r requirements_reference.txt
@@ -136,3 +136,4 @@ These commands replace the two corresponding CSV files in `pisa_model/results`. 
 - For Figure 22a and Table S35, run `python -B transition/transition.py` from this directory. The [load sweep](transition/README.md) covers 100 positive forces on each of two meshes. The shaded range uses paired differences within each update order.
 - For Equation (17) and Tables S36 and S37, use `addpath('joint')` and then `joint_limits()` in MATLAB. Run `python -B joint/force_sampling.py` in a shell to count changes on shifted load grids. The commands `python -B joint/limits_midpoint.py` and `python -B joint/clay_midpoint.py` solve the first-order equations by implicit midpoint differences. See the [combined limits and reaction contributions](joint/README.md) for settings and outputs.
 - Figure 22b uses the 1,536-interval solutions. The figure command reads the supplied tables. To plot new results, replace `transition/transition.csv` and `joint/joint_intervals.csv` in a working copy with the corresponding files from `outputs` before running `run_supplement('figures')`.
+- For Figure 23, Equation (18), Equation (S51) and Tables S38–S41, run `python -B design/design.py` and, in MATLAB, `addpath('design')` followed by `wall_fem()`. See [reaction interactions and changes in the governing response](design/README.md). To render the figure with recomputed values, copy `wall_switches.csv` and `wall_limits.csv` from `outputs/design` into `design` in the working copy before running the figure command.

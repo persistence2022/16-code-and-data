@@ -18,6 +18,7 @@ Figure 19,6,Figure_19,research_base/research/code/plot_finite_update.m,research_
 Figure 20,4,Figure_20,research_base/research/code/plot_response_factors.m,research_base/research/reference_results/response/response_factors.csv | research_base/research/reference_results/response/tangent_samples.csv
 Figure 21,4,Figure_21,research_base/research/code/plot_common_load.m,diameter_study/sensitivity.csv
 Figure 22,2,Figure_22,research_base/research/code/plot_transition_limits.m,transition/transition.csv | joint/joint_intervals.csv
+Figure 23,2,Figure_23,research_base/research/code/plot_wall_limits.m,design/wall_switches.csv | design/wall_limits.csv
 Figure S1,4,Figure_S01,research_base/research/code/plot_validation_figures.m,research_base/research/soil_profiles/offshore_profiles_0p05m.csv | research_base/research/published_data/cowden_interpreted_soil_profiles.csv | research_base/research/published_data/dunkirk_interpreted_G0_profile.csv
 Figure S2,2,Figure_S02,research_base/research/code/plot_validation_figures.m,research_base/research/pisa_model/results/published_sand_table7_verification.csv
 Figure S3,4,Figure_S03,research_base/research/code/plot_additional_checks.m,research_base/research/pisa_model/results/independent_bvp_matlab_comparison.csv | research_base/research/field_validation/reference_results/numerical_checks/mesh_convergence.csv
